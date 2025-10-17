@@ -458,7 +458,7 @@ function registerBlockTools(server: McpServer, bot: mineflayer.Bot) {
 
   server.tool(
     "dig-block",
-    "Dig a block at the specified position",
+    "Dig a block at the specified position. For many blocks calling this once is not enough to mine and add to inventory. Must call dig several times to add to inventory.",
     {
       x: z.number().describe("X coordinate"),
       y: z.number().describe("Y coordinate"),
